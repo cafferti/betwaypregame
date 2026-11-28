@@ -16,6 +16,8 @@ from liveprice import refresh_live_price
 import netstatus
 import controls
 import altlines
+import bettracker as tracking
+import bets_explorer
 
 STAKE_NAIRA = 100
 MAX_STAKE_NAIRA = (
@@ -427,6 +429,9 @@ async def settlement_loop(placer: BetPlacer):
 # ============================================================
 
 
+_IN_FLIGHT = set()  # selections currently being placed (stops a real alert and an alternate line betting the same one twice)
+
+
 async def process_result(result, placer, already_bet, loop):
     """From a passed evaluation to the bet (used for real alerts AND alternate lines)."""
     _play_sound("passed")
@@ -446,9 +451,10 @@ async def process_result(result, placer, already_bet, loop):
         return
 
     outcome_key = f"{result['line_type']}:{result['outcomeId']}"
-    if outcome_key in already_bet:
+    if outcome_key in already_bet or outcome_key in _IN_FLIGHT:
         print(f"⏭️  BET SKIPPED [already_bet_this_outcome] — {_describe_result(result)}")
         return
+    _IN_FLIGHT.add(outcome_key)
 
     bet_event = _build_bet_event(result)
     category = controls.category_of(
@@ -476,6 +482,12 @@ async def process_result(result, placer, already_bet, loop):
                 result,
                 bet_result,
             )
+            try:
+                await loop.run_in_executor(
+                    bet_executor, tracking.record_bet, result, bet_result, stake
+                )
+            except Exception as e:
+                print(f"[tracking] could not record this bet — {e}")
     except Exception as e:
         if netstatus.is_network_error(e):
             netstatus.waiting(
@@ -483,6 +495,8 @@ async def process_result(result, placer, already_bet, loop):
             )  # silent: the pulsing WAITING line is the only output
         else:
             print(f"[orchestrator] ERROR: bet placement failed — {e}")
+    finally:
+        _IN_FLIGHT.discard(outcome_key)
 
 
 async def consume_and_evaluate(
@@ -523,6 +537,19 @@ async def consume_and_evaluate(
             continue
 
         await process_result(result, placer, already_bet, loop)
+
+
+async def clv_loop():
+    """Every 45 s: read Pinnacle's price on the line of each tracked bet whose match is about to start."""
+    loop = asyncio.get_running_loop()
+    while True:
+        await asyncio.sleep(45)
+        try:
+            await netstatus.wait_online_async()
+            await loop.run_in_executor(None, tracking.capture_closing_once)
+            await loop.run_in_executor(None, bets_explorer.backfill_step, 2)
+        except Exception as e:
+            print(f"[clv] ERROR: {type(e).__name__}: {e}")
 
 
 async def alt_consumer(
@@ -690,6 +717,7 @@ async def main():
             alt_consumer(
                 alt_queue, football_cache, basketball_cache, placer, already_bet
             ),
+            clv_loop(),
             settlement_loop(placer),
             control_watcher(),
         )

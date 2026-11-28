@@ -6,12 +6,12 @@
     "bb_over": false,
     "bb_under": false,
     "fb_moneyline": false,
-    "fb_spread": true,
+    "fb_spread": false,
     "fb_over": false,
     "fb_under": false
   },
   "stakes": {
-    "bb_moneyline": 100.0,
+    "bb_moneyline": 300.0,
     "bb_spread": 100.0,
     "bb_over": 100.0,
     "bb_under": 100.0,
@@ -20,5 +20,6 @@
     "fb_over": 100.0,
     "fb_under": 100.0
   },
-  "token": "eac5bcd56b6d77474bf6db1fd2ea1dec"
+  "filters": {},
+  "token": "5595196e2c992d3d4e00670b3a47fafb"
 }

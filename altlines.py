@@ -21,18 +21,13 @@ from collections import deque
 
 import requests
 
+import controls
 import netstatus
 
 EVENTS_URL = "https://sword.pinnacleoddsdropper.com/events/{event_id}"
 
-ALT_LINES_ENABLED = True
+# (on/off, minimum drop and the per-alert cap are dashboard filters: alt_enabled, alt_min_drop, alt_max_per_alert)
 ALT_REFETCH_SEC = 20  # don't reload the same match more often than this
-ALT_MIN_DROP_PERCENT = (
-    None  # None = use the triggering alert's own minDropPercent (5 if missing)
-)
-ALT_MAX_PER_ALERT = (
-    30  # at most this many alternate lines per alert (biggest drops first)
-)
 REQUEST_TIMEOUT_SEC = 12
 SEEN_MAX = 20000
 
@@ -83,6 +78,62 @@ def fetch_event(event_id):
         return None
 
 
+_event_cache = {}
+
+
+def get_event(eid, max_age=15.0):
+    """The match's Pinnacle data, from a short-lived cache or freshly loaded (max_age=0 forces a reload)."""
+    eid = str(eid)
+    now = time.time()
+    with _lock:
+        hit = _event_cache.get(eid)
+        if hit and now - hit[0] <= max_age:
+            return hit[1]
+    data = fetch_event(eid)
+    if data:
+        with _lock:
+            _event_cache[eid] = (now, data)
+            if len(_event_cache) > 200:
+                for k in sorted(_event_cache, key=lambda k: _event_cache[k][0])[:100]:
+                    _event_cache.pop(k, None)
+    return data
+
+
+def prices_in_event(data, period, line_type, key):
+    """
+    Pinnacle's current prices on ONE exact line, or None: spread -> (home, away) at home
+    handicap `key`; total -> (over, under) at total `key`; money_line -> (home, draw, away).
+    """
+    for per in (data.get("periods") or {}).values():
+        if int(_f(per.get("number")) or 0) != period:
+            continue
+        if per.get("period_status") not in (None, 1):
+            return None
+        if line_type == "spread":
+            for k, ln in (per.get("spreads") or {}).items():
+                h = _f(ln.get("hdp") if ln.get("hdp") is not None else k)
+                if h is not None and key is not None and abs(h - key) < 1e-6:
+                    a, b = _f(ln.get("home")), _f(ln.get("away"))
+                    return (a, b) if a and b else None
+        elif line_type == "total":
+            for k, ln in (per.get("totals") or {}).items():
+                p = _f(ln.get("points") if ln.get("points") is not None else k)
+                if p is not None and key is not None and abs(p - key) < 1e-6:
+                    a, b = _f(ln.get("over")), _f(ln.get("under"))
+                    return (a, b) if a and b else None
+        elif line_type == "money_line":
+            ml = per.get("money_line")
+            if ml:
+                h, d, a = _f(ml.get("home")), _f(ml.get("draw")), _f(ml.get("away"))
+                return (h, d, a) if h and a else None
+    return None
+
+
+def line_prices(eid, period, line_type, key, max_age=15.0):
+    data = get_event(eid, max_age)
+    return prices_in_event(data, period, line_type, key) if data else None
+
+
 def _drop(series, ref_ms, window_ms, current):
     """
     (drop %, reference price) when the line is genuinely DROPPING, else (None, None).
@@ -124,7 +175,7 @@ def build_alt_alerts(alert, allowed_fn=None):
     allowed_fn(sport_name, line_type, period) -> bool says which periods may be bet.
     Returns [] when disabled, throttled, already started, or nothing is dropping.
     """
-    if not ALT_LINES_ENABLED:
+    if not controls.fv("alt_enabled"):
         return []
     eid = str(alert.get("eventId") or "")
     if not eid:
@@ -139,7 +190,7 @@ def build_alt_alerts(alert, allowed_fn=None):
             for k in sorted(_last_fetch, key=_last_fetch.get)[:1500]:
                 _last_fetch.pop(k, None)
 
-    data = fetch_event(eid)
+    data = get_event(eid, max_age=15.0)
     if not data:
         return []
 
@@ -155,7 +206,7 @@ def build_alt_alerts(alert, allowed_fn=None):
 
     window_ms = int(_f(alert.get("timeIntervalMs")) or 210000)
     ref_ms = int(_f(alert.get("timestamp")) or now_ms)
-    min_drop = ALT_MIN_DROP_PERCENT
+    min_drop = controls.fv("alt_min_drop") or None  # 0 = use the triggering alert's own
     if min_drop is None:
         min_drop = _f(alert.get("minDropPercent")) or 5.0
     lo, hi = _f(alert.get("lowerBoundOdds")), _f(alert.get("upperBoundOdds"))
@@ -271,4 +322,4 @@ def build_alt_alerts(alert, allowed_fn=None):
                     consider(number, "money_line", None, side, price, series, prices)
 
     found.sort(key=lambda x: -x[0])
-    return [a for _, a in found[:ALT_MAX_PER_ALERT]]
+    return [a for _, a in found[: int(controls.fv("alt_max_per_alert"))]]

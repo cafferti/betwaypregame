@@ -1,0 +1,453 @@
+{"type": "bet", "key": "total:72703240225total=164.5~12", "placed_at": 1795231149.8571827, "delay_sec": 9.4, "sport": "basketball", "line_type": "total", "outcome": "over", "period": 0, "pin_key": 164.5, "pinnacle_event_id": "1640465508", "starts_ms": 1795241100000.0, "betway_price": 1.9, "betway_line": 164.5, "fair_bet": 0.54956, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 4.42}
+{"type": "bet", "key": "total:72703240225total=163.5~12", "placed_at": 1795231151.9850657, "delay_sec": 11.5, "sport": "basketball", "line_type": "total", "outcome": "over", "period": 0, "pin_key": 163.5, "pinnacle_event_id": "1640465508", "starts_ms": 1795241100000.0, "betway_price": 1.81, "betway_line": 163.5, "fair_bet": 0.57695, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 4.43}
+{"type": "bet", "key": "spread:7392913414hcp=0:2~1711", "placed_at": 1795248131.829176, "delay_sec": 15.2, "sport": "football", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -2.0, "pinnacle_event_id": "1640481870", "starts_ms": 1795262400000.0, "betway_price": 3.4, "betway_line": -2.0, "fair_bet": 0.40722, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 9.49}
+{"type": "bet", "key": "spread:7392913465hcp=0:1~1711", "placed_at": 1795248131.830075, "delay_sec": 15.2, "sport": "football", "line_type": "spread", "outcome": "home", "period": 1, "pin_key": -1.0, "pinnacle_event_id": "1640481870", "starts_ms": 1795262400000.0, "betway_price": 4, "betway_line": -1.0, "fair_bet": 0.43044, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 20.11}
+{"type": "bet", "key": "spread:7334971214hcp=0:2~1711", "placed_at": 1795248217.4197943, "delay_sec": 8.5, "sport": "football", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -2.0, "pinnacle_event_id": "1640481842", "starts_ms": 1795258800000.0, "betway_price": 2.17, "betway_line": -2.0, "fair_bet": 0.63833, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 8.97}
+{"type": "bet", "key": "spread:72904698223hcp=20.5~1714", "placed_at": 1795248386.983033, "delay_sec": 7.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 20.5, "pinnacle_event_id": "1640474297", "starts_ms": 1795258800000.0, "betway_price": 1.84, "betway_line": 20.5, "fair_bet": 0.5858, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 7.79}
+{"type": "bet", "key": "spread:72703252223hcp=-5.5~1715", "placed_at": 1795248467.87705, "delay_sec": 14.5, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -5.5, "pinnacle_event_id": "1640474230", "starts_ms": 1795250100000.0, "betway_price": 1.81, "betway_line": 5.5, "fair_bet": 0.59435, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 7.58}
+{"type": "bet", "key": "money_line:72703252645", "placed_at": 1795248467.8780985, "delay_sec": 14.5, "sport": "basketball", "line_type": "money_line", "outcome": "away", "period": 1, "pin_key": null, "pinnacle_event_id": "1640474230", "starts_ms": 1795250100000.0, "betway_price": 2.32, "betway_line": null, "fair_bet": 0.4688, "comparable": true, "stake": 300.0, "reversed": false, "alt": true, "ev": 8.76}
+{"type": "bet", "key": "spread:7270325266hcp=-2.5~1715", "placed_at": 1795248471.0232973, "delay_sec": 17.7, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 1, "pin_key": -2.5, "pinnacle_event_id": "1640474230", "starts_ms": 1795250100000.0, "betway_price": 1.84, "betway_line": 2.5, "fair_bet": 0.58678, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 7.97}
+{"type": "bet", "key": "spread:72904698223hcp=19.5~1714", "placed_at": 1795248555.4847417, "delay_sec": 7.8, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 19.5, "pinnacle_event_id": "1640474297", "starts_ms": 1795258800000.0, "betway_price": 1.79, "betway_line": 19.5, "fair_bet": 0.59596, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.68}
+{"type": "bet", "key": "spread:72703252223hcp=-4.5~1715", "placed_at": 1795248578.9942687, "delay_sec": 9.2, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -4.5, "pinnacle_event_id": "1640474230", "starts_ms": 1795250100000.0, "betway_price": 1.91, "betway_line": 4.5, "fair_bet": 0.55757, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.5}
+{"type": "bet", "key": "spread:73466368223hcp=3.5~1714", "placed_at": 1795249146.4967556, "delay_sec": 8.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 3.5, "pinnacle_event_id": "1640493737", "starts_ms": 1795266000000.0, "betway_price": 1.87, "betway_line": 3.5, "fair_bet": 0.57717, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 7.93}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249402.5242834, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249402.571178, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249402.587445, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249449.3690655, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249449.3725994, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249449.3748074, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249495.6528652, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249495.6551852, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249495.6571429, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249541.9166543, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249541.93488, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249541.950862, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249588.7008164, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249588.701447, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249588.7020137, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249642.1368763, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249642.1426554, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249642.2539897, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249689.0656495, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249689.0666444, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249689.0674784, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249735.9243195, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249735.9255917, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249735.9265, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249782.8076317, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249782.8098953, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249782.8112242, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249831.2750623, "fair_close": 0.6010485719245152}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249831.2800872, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249831.2851384, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249878.008783, "fair_close": 0.6017556113444475}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249878.0102766, "fair_close": 0.4422674702717078}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249878.012045, "fair_close": 0.5652869694411148}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249924.3341746, "fair_close": 0.6234635511952519}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249924.336222, "fair_close": 0.45875064884277694}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249924.3370438, "fair_close": 0.5874406847437621}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795249970.5600696, "fair_close": 0.6234635511952519}
+{"type": "close", "key": "money_line:72703252645", "at": 1795249970.5607326, "fair_close": 0.45875064884277694}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795249970.561212, "fair_close": 0.5874406847437621}
+{"type": "close", "key": "spread:72703252223hcp=-5.5~1715", "at": 1795250016.805812, "fair_close": 0.6234635511952519}
+{"type": "close", "key": "money_line:72703252645", "at": 1795250016.806628, "fair_close": 0.45875064884277694}
+{"type": "close", "key": "spread:72703252223hcp=-4.5~1715", "at": 1795250016.8073382, "fair_close": 0.5874406847437621}
+{"type": "bet", "key": "money_line:734955462195", "placed_at": 1795254358.5907931, "delay_sec": 10.9, "sport": "basketball", "line_type": "money_line", "outcome": "away", "period": 0, "pin_key": null, "pinnacle_event_id": "1640493707", "starts_ms": 1795264200000.0, "betway_price": 2.31, "betway_line": null, "fair_bet": 0.46977, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 8.52}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258110.759017, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258113.168607, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258160.076019, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258161.9114182, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258208.5072312, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258210.0093772, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258256.193322, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258258.3102608, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258306.063735, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258307.8663073, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258354.676499, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258356.9494565, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258403.7521486, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258405.343245, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258453.0316517, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258454.6202016, "fair_close": 0.5820633534524533}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258501.6188827, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:72904698223hcp=19.5~1714", "at": 1795258503.498948, "fair_close": 0.6098580942091052}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258552.3554494, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258647.4778376, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258697.8003275, "fair_close": 0.581925996898389}
+{"type": "close", "key": "spread:7334971214hcp=0:2~1711", "at": 1795258745.8975646, "fair_close": 0.581925996898389}
+{"type": "bet", "key": "spread:74750498223hcp=-1.5~1714", "placed_at": 1795258753.053534, "delay_sec": 10.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -1.5, "pinnacle_event_id": "1640504856", "starts_ms": 1795273200000.0, "betway_price": 2.04, "betway_line": -1.5, "fair_bet": 0.52438, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.97}
+{"type": "bet", "key": "spread:74750498223hcp=1.5~1714", "placed_at": 1795258756.8719962, "delay_sec": 14.2, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640504856", "starts_ms": 1795273200000.0, "betway_price": 1.83, "betway_line": 1.5, "fair_bet": 0.58198, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.5}
+{"type": "bet", "key": "spread:74750498223hcp=-2.5~1714", "placed_at": 1795258761.5375686, "delay_sec": 18.8, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -2.5, "pinnacle_event_id": "1640504856", "starts_ms": 1795273200000.0, "betway_price": 2.2, "betway_line": -2.5, "fair_bet": 0.48387, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.45}
+{"type": "bet", "key": "spread:74750498223hcp=2.5~1714", "placed_at": 1795258764.42316, "delay_sec": 21.7, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 2.5, "pinnacle_event_id": "1640504856", "starts_ms": 1795273200000.0, "betway_price": 1.71, "betway_line": 2.5, "fair_bet": 0.61442, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 5.06}
+{"type": "bet", "key": "spread:73466368223hcp=1.5~1714", "placed_at": 1795260062.311363, "delay_sec": 9.0, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640493737", "starts_ms": 1795266000000.0, "betway_price": 1.88, "betway_line": 1.5, "fair_bet": 0.5754, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.18}
+{"type": "bet", "key": "spread:75109968223hcp=-9.5~1714", "placed_at": 1795261487.2772717, "delay_sec": 10.5, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -9.5, "pinnacle_event_id": "1640493695", "starts_ms": 1795262400000.0, "betway_price": 1.89, "betway_line": -9.5, "fair_bet": 0.5701, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 7.75}
+{"type": "close", "key": "spread:7392913414hcp=0:2~1711", "at": 1795261714.6650066, "fair_close": 0.336497388593564}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795261714.6658266, "fair_close": 0.2598158588653595}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795261716.4967763, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913414hcp=0:2~1711", "at": 1795261764.0786195, "fair_close": 0.336497388593564}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795261764.0805814, "fair_close": 0.2598158588653595}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795261767.318689, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913414hcp=0:2~1711", "at": 1795261814.1511908, "fair_close": 0.336497388593564}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795261814.1548798, "fair_close": 0.2598158588653595}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795261817.18319, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795261869.7438393, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795261918.2069893, "fair_close": 0.5701037671781508}
+{"type": "bet", "key": "spread:73113802223hcp=-22.5~1714", "placed_at": 1795261958.699274, "delay_sec": 15.5, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -22.5, "pinnacle_event_id": "1640481862", "starts_ms": 1795262400000.0, "betway_price": 1.85, "betway_line": -22.5, "fair_bet": 0.57577, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.52}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795261968.4944618, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262019.7746043, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262071.5354939, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795262120.4956284, "fair_close": 0.24902080691798262}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262122.272416, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795262172.1521814, "fair_close": 0.25143475057762554}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262174.1707814, "fair_close": 0.5701037671781508}
+{"type": "bet", "key": "spread:73113802223hcp=-23.5~1714", "placed_at": 1795262191.2917752, "delay_sec": 16.7, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -23.5, "pinnacle_event_id": "1640481862", "starts_ms": 1795262400000.0, "betway_price": 1.85, "betway_line": -23.5, "fair_bet": 0.59086, "comparable": false, "stake": 100.0, "reversed": false, "alt": false, "ev": 9.31}
+{"type": "bet", "key": "spread:74750500223hcp=-18.5~1715", "placed_at": 1795262201.1114216, "delay_sec": 14.4, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -18.5, "pinnacle_event_id": "1640504992", "starts_ms": 1795275000000.0, "betway_price": 1.86, "betway_line": 18.5, "fair_bet": 0.5683, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 5.7}
+{"type": "bet", "key": "spread:74750500223hcp=-19.5~1715", "placed_at": 1795262207.7024097, "delay_sec": 43.9, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -19.5, "pinnacle_event_id": "1640504992", "starts_ms": 1795275000000.0, "betway_price": 1.76, "betway_line": 19.5, "fair_bet": 0.60583, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.63}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795262224.0821278, "fair_close": 0.25143475057762554}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262226.348406, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795262275.5211654, "fair_close": 0.25143475057762554}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262277.4063463, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795262326.5882235, "fair_close": 0.25143475057762554}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262328.5866742, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "spread:7392913465hcp=0:1~1711", "at": 1795262379.0099094, "fair_close": 0.25143475057762554}
+{"type": "close", "key": "spread:75109968223hcp=-9.5~1714", "at": 1795262381.8631434, "fair_close": 0.5701037671781508}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263499.5984888, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263547.1208155, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263594.7152092, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263644.649737, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263691.5787294, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263738.0766382, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263784.965216, "fair_close": 0.29243233272120195}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263832.2337356, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263880.1247098, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263926.756263, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795263973.8361647, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795264020.5253882, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795264067.2794387, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795264114.0814822, "fair_close": 0.29041747848540334}
+{"type": "bet", "key": "spread:73440400223hcp=7.5~1715", "placed_at": 1795264124.0565646, "delay_sec": 10.4, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 7.5, "pinnacle_event_id": "1640688938", "starts_ms": 1795280400000.0, "betway_price": 1.79, "betway_line": -7.5, "fair_bet": 0.59944, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 7.3}
+{"type": "close", "key": "money_line:734955462195", "at": 1795264160.7944448, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "money_line:734955462195", "at": 1795264208.2346303, "fair_close": 0.29041747848540334}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265530.1856754, "fair_close": 0.5877998303759154}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265580.301137, "fair_close": 0.5877998303759154}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265627.221774, "fair_close": 0.5877998303759154}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265675.3457644, "fair_close": 0.5877998303759154}
+{"type": "bet", "key": "spread:74750494223hcp=-6.5~1714", "placed_at": 1795265708.6208138, "delay_sec": 16.4, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -6.5, "pinnacle_event_id": "1640481907", "starts_ms": 1795266000000.0, "betway_price": 2.09, "betway_line": -6.5, "fair_bet": 0.52548, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 9.83}
+{"type": "bet", "key": "spread:74750494223hcp=-7.5~1714", "placed_at": 1795265708.6220212, "delay_sec": 16.4, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -7.5, "pinnacle_event_id": "1640481907", "starts_ms": 1795266000000.0, "betway_price": 2.25, "betway_line": -7.5, "fair_bet": 0.48053, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 8.12}
+{"type": "bet", "key": "spread:74750494223hcp=-5.5~1714", "placed_at": 1795265715.0311291, "delay_sec": 22.9, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -5.5, "pinnacle_event_id": "1640481907", "starts_ms": 1795266000000.0, "betway_price": 1.9, "betway_line": -5.5, "fair_bet": 0.57009, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 8.32}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265721.8844445, "fair_close": 0.5877998303759154}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795265723.2896266, "fair_close": 0.5463208079489369}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795265723.290752, "fair_close": 0.502388304113429}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795265723.2916992, "fair_close": 0.5837466997490168}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265770.4120314, "fair_close": 0.584440539414908}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795265773.2703795, "fair_close": 0.5397585818657021}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795265773.271683, "fair_close": 0.49536348475326103}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795265773.2733257, "fair_close": 0.5776135926364551}
+{"type": "bet", "key": "spread:7475049466hcp=-3.5~1714", "placed_at": 1795265782.0639327, "delay_sec": 23.2, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 1, "pin_key": -3.5, "pinnacle_event_id": "1640481907", "starts_ms": 1795266000000.0, "betway_price": 2.0, "betway_line": -3.5, "fair_bet": 0.52423, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 4.85}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265819.7442029, "fair_close": 0.584440539414908}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795265821.3781648, "fair_close": 0.5194671456401995}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795265821.3804934, "fair_close": 0.4756236952617137}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795265821.381394, "fair_close": 0.5573951698216922}
+{"type": "close", "key": "spread:7475049466hcp=-3.5~1714", "at": 1795265821.38214, "fair_close": 0.5126799155639764}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265867.5995913, "fair_close": 0.584440539414908}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795265869.2050657, "fair_close": 0.5183819704435265}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795265869.2061172, "fair_close": 0.47232099828666696}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795265869.207057, "fair_close": 0.5593937625554671}
+{"type": "close", "key": "spread:7475049466hcp=-3.5~1714", "at": 1795265869.2077873, "fair_close": 0.5104367405479615}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265915.6152425, "fair_close": 0.584440539414908}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795265917.1029494, "fair_close": 0.49074228842505835}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795265917.1043234, "fair_close": 0.44643464724776677}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795265917.1058502, "fair_close": 0.5365496163380213}
+{"type": "close", "key": "spread:7475049466hcp=-3.5~1714", "at": 1795265917.1340914, "fair_close": 0.4929786075082166}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795265963.6055315, "fair_close": 0.584440539414908}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795265964.9368658, "fair_close": 0.49074228842505835}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795265964.9382584, "fair_close": 0.44643464724776677}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795265964.9394414, "fair_close": 0.5365496163380213}
+{"type": "close", "key": "spread:7475049466hcp=-3.5~1714", "at": 1795265964.9406872, "fair_close": 0.4929786075082166}
+{"type": "close", "key": "spread:73466368223hcp=1.5~1714", "at": 1795266011.5339217, "fair_close": 0.584440539414908}
+{"type": "close", "key": "spread:74750494223hcp=-6.5~1714", "at": 1795266013.7008548, "fair_close": 0.49074228842505835}
+{"type": "close", "key": "spread:74750494223hcp=-7.5~1714", "at": 1795266013.7025962, "fair_close": 0.44643464724776677}
+{"type": "close", "key": "spread:74750494223hcp=-5.5~1714", "at": 1795266013.7036679, "fair_close": 0.5365496163380213}
+{"type": "close", "key": "spread:7475049466hcp=-3.5~1714", "at": 1795266013.704893, "fair_close": 0.4929786075082166}
+{"type": "bet", "key": "spread:74503112223hcp=6.5~1714", "placed_at": 1795266228.5974617, "delay_sec": 17.5, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 6.5, "pinnacle_event_id": "1640493744", "starts_ms": 1795267800000.0, "betway_price": 1.87, "betway_line": 6.5, "fair_bet": 0.60593, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 13.31}
+{"type": "bet", "key": "money_line:74503112644", "placed_at": 1795266228.5987616, "delay_sec": 17.5, "sport": "basketball", "line_type": "money_line", "outcome": "home", "period": 1, "pin_key": null, "pinnacle_event_id": "1640493744", "starts_ms": 1795267800000.0, "betway_price": 2.6, "betway_line": null, "fair_bet": 0.43435, "comparable": true, "stake": 300.0, "reversed": false, "alt": true, "ev": 12.93}
+{"type": "bet", "key": "money_line:745031122194", "placed_at": 1795266298.9531894, "delay_sec": 17.3, "sport": "basketball", "line_type": "money_line", "outcome": "home", "period": 0, "pin_key": null, "pinnacle_event_id": "1640493744", "starts_ms": 1795267800000.0, "betway_price": 2.85, "betway_line": null, "fair_bet": 0.40881, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 16.51}
+{"type": "bet", "key": "spread:74503112223hcp=5.5~1714", "placed_at": 1795266298.9542177, "delay_sec": 17.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 5.5, "pinnacle_event_id": "1640493744", "starts_ms": 1795267800000.0, "betway_price": 1.9, "betway_line": 5.5, "fair_bet": 0.60432, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 14.82}
+{"type": "bet", "key": "spread:72658520223hcp=1.5~1715", "placed_at": 1795274237.5732195, "delay_sec": 17.1, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640513829", "starts_ms": 1795280400000.0, "betway_price": 1.84, "betway_line": -1.5, "fair_bet": 0.57932, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.6}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274327.6977594, "fair_close": 0.5333609928975358}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274327.6991978, "fair_close": 0.5748315931284358}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274375.8969362, "fair_close": 0.5333609928975358}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274375.8977413, "fair_close": 0.5748315931284358}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274424.544604, "fair_close": 0.5333609928975358}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274424.5465817, "fair_close": 0.5748315931284358}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274472.9708164, "fair_close": 0.537728102637209}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274472.9749491, "fair_close": 0.5793875803245833}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274524.8524318, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274524.8561819, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274571.7025993, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274571.704031, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274621.1690166, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274621.1730607, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274670.0755885, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274670.0830934, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274718.0392933, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274718.0408463, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274764.832155, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274764.8327847, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274811.2519653, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274811.253022, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274859.8568535, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274859.8575456, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274922.020704, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274922.0220196, "fair_close": 0.581978734322605}
+{"type": "close", "key": "spread:74750500223hcp=-18.5~1715", "at": 1795274971.84772, "fair_close": 0.5409223244325863}
+{"type": "close", "key": "spread:74750500223hcp=-19.5~1715", "at": 1795274971.8493555, "fair_close": 0.581978734322605}
+{"type": "bet", "key": "spread:7447663466hcp=-4.5~1715", "placed_at": 1795275190.7454762, "delay_sec": 20.2, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 1, "pin_key": -4.5, "pinnacle_event_id": "1640505006", "starts_ms": 1795276800000.0, "betway_price": 1.83, "betway_line": 4.5, "fair_bet": 0.57388, "comparable": false, "stake": 100.0, "reversed": false, "alt": false, "ev": 5.02}
+{"type": "bet", "key": "spread:73833426223hcp=1.5~1714", "placed_at": 1795275250.4483397, "delay_sec": 11.8, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640505017", "starts_ms": 1795276800000.0, "betway_price": 1.84, "betway_line": 1.5, "fair_bet": 0.57492, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 5.79}
+{"type": "bet", "key": "money_line:73833426644", "placed_at": 1795275253.2564416, "delay_sec": 14.6, "sport": "basketball", "line_type": "money_line", "outcome": "home", "period": 1, "pin_key": null, "pinnacle_event_id": "1640505017", "starts_ms": 1795276800000.0, "betway_price": 1.9, "betway_line": null, "fair_bet": 0.59803, "comparable": true, "stake": 300.0, "reversed": false, "alt": true, "ev": 13.63}
+{"type": "bet", "key": "spread:73833422223hcp=1.5~1715", "placed_at": 1795275448.7625313, "delay_sec": 24.7, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640551627", "starts_ms": 1795276800000.0, "betway_price": 1.84, "betway_line": -1.5, "fair_bet": 0.59086, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.72}
+{"type": "bet", "key": "spread:73496724223hcp=-15.5~1714", "placed_at": 1795275508.0185583, "delay_sec": 13.2, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -15.5, "pinnacle_event_id": "1640511514", "starts_ms": 1795276800000.0, "betway_price": 1.8, "betway_line": -15.5, "fair_bet": 0.59086, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.36}
+{"type": "bet", "key": "money_line:738334222195", "placed_at": 1795275548.7594526, "delay_sec": 17.0, "sport": "basketball", "line_type": "money_line", "outcome": "away", "period": 0, "pin_key": null, "pinnacle_event_id": "1640551627", "starts_ms": 1795276800000.0, "betway_price": 1.62, "betway_line": null, "fair_bet": 0.63098, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 2.22}
+{"type": "bet", "key": "spread:72674038223hcp=9.5~1714", "placed_at": 1795275692.7698698, "delay_sec": 22.6, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 9.5, "pinnacle_event_id": "1640630433", "starts_ms": 1795276800000.0, "betway_price": 1.89, "betway_line": 9.5, "fair_bet": 0.60549, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 14.44}
+{"type": "close", "key": "spread:73833426223hcp=1.5~1714", "at": 1795276123.0745316, "fair_close": 0.5514313923128418}
+{"type": "close", "key": "money_line:73833426644", "at": 1795276123.083037, "fair_close": 0.5465375254578703}
+{"type": "close", "key": "spread:73833422223hcp=1.5~1715", "at": 1795276126.736654, "fair_close": 0.5738756751985338}
+{"type": "close", "key": "money_line:738334222195", "at": 1795276126.7533007, "fair_close": 0.6155406873654473}
+{"type": "close", "key": "spread:72674038223hcp=9.5~1714", "at": 1795276145.6434767, "fair_close": 0.5042587841935052}
+{"type": "close", "key": "spread:73833426223hcp=1.5~1714", "at": 1795276196.0558877, "fair_close": 0.5514313923128418}
+{"type": "close", "key": "money_line:73833426644", "at": 1795276196.0572813, "fair_close": 0.5465375254578703}
+{"type": "close", "key": "spread:73833422223hcp=1.5~1715", "at": 1795276198.4075081, "fair_close": 0.5738756751985338}
+{"type": "close", "key": "money_line:738334222195", "at": 1795276198.4086392, "fair_close": 0.6155406873654473}
+{"type": "close", "key": "spread:72674038223hcp=9.5~1714", "at": 1795276205.478997, "fair_close": 0.5042587841935052}
+{"type": "close", "key": "spread:73833426223hcp=1.5~1714", "at": 1795276257.8954594, "fair_close": 0.5514313923128418}
+{"type": "close", "key": "money_line:73833426644", "at": 1795276257.8968766, "fair_close": 0.5465375254578703}
+{"type": "close", "key": "spread:73833422223hcp=1.5~1715", "at": 1795276261.9294672, "fair_close": 0.5738756751985338}
+{"type": "close", "key": "money_line:738334222195", "at": 1795276261.9307406, "fair_close": 0.6155406873654473}
+{"type": "close", "key": "spread:72674038223hcp=9.5~1714", "at": 1795276268.404269, "fair_close": 0.5042587841935052}
+{"type": "close", "key": "spread:73833426223hcp=1.5~1714", "at": 1795276322.7592118, "fair_close": 0.5514313923128418}
+{"type": "close", "key": "money_line:73833426644", "at": 1795276322.760582, "fair_close": 0.5465375254578703}
+{"type": "close", "key": "spread:73833422223hcp=1.5~1715", "at": 1795276326.4913163, "fair_close": 0.5738756751985338}
+{"type": "close", "key": "money_line:738334222195", "at": 1795276326.4927547, "fair_close": 0.6155406873654473}
+{"type": "close", "key": "spread:72674038223hcp=9.5~1714", "at": 1795276332.217729, "fair_close": 0.5042587841935052}
+{"type": "close", "key": "spread:73833426223hcp=1.5~1714", "at": 1795276835.5277624, "fair_close": 0.5514313923128418}
+{"type": "close", "key": "money_line:73833426644", "at": 1795276835.529305, "fair_close": 0.5433509531704531}
+{"type": "close", "key": "spread:73833422223hcp=1.5~1715", "at": 1795276838.1442187, "fair_close": 0.5749248180872094}
+{"type": "close", "key": "money_line:738334222195", "at": 1795276838.145524, "fair_close": 0.6155406873654473}
+{"type": "close", "key": "spread:72674038223hcp=9.5~1714", "at": 1795276842.1867101, "fair_close": 0.47302533396324864}
+{"type": "bet", "key": "money_line:745009842194", "placed_at": 1795277008.8754692, "delay_sec": 15.0, "sport": "basketball", "line_type": "money_line", "outcome": "home", "period": 0, "pin_key": null, "pinnacle_event_id": "1640505036", "starts_ms": 1795278600000.0, "betway_price": 1.79, "betway_line": null, "fair_bet": 0.60214, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 7.78}
+{"type": "bet", "key": "spread:72627116223hcp=-19.5~1715", "placed_at": 1795277215.5535417, "delay_sec": 8.4, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -19.5, "pinnacle_event_id": "1640504944", "starts_ms": 1795278600000.0, "betway_price": 1.8, "betway_line": 19.5, "fair_bet": 0.60609, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 9.1}
+{"type": "bet", "key": "spread:7262711666hcp=-10.5~1715", "placed_at": 1795277261.3466647, "delay_sec": 14.2, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 1, "pin_key": -10.5, "pinnacle_event_id": "1640504944", "starts_ms": 1795278600000.0, "betway_price": 1.83, "betway_line": 10.5, "fair_bet": 0.57596, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 5.4}
+{"type": "bet", "key": "money_line:756218242194", "placed_at": 1795280830.5504563, "delay_sec": 3244.6, "sport": "basketball", "line_type": "money_line", "outcome": "home", "period": 0, "pin_key": null, "pinnacle_event_id": "1640580568", "starts_ms": 1795277700000.0, "betway_price": 5.7, "betway_line": null, "fair_bet": 0.52044, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 196.65}
+{"type": "bet", "key": "money_line:735295282195", "placed_at": 1795280851.609749, "delay_sec": 2749.7, "sport": "basketball", "line_type": "money_line", "outcome": "away", "period": 0, "pin_key": null, "pinnacle_event_id": "1640504929", "starts_ms": 1795278600000.0, "betway_price": 2.3, "betway_line": null, "fair_bet": 0.56627, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 30.24}
+{"type": "bet", "key": "spread:7344210066hcp=1.5~1714", "placed_at": 1795280988.421605, "delay_sec": 452.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 1, "pin_key": 1.5, "pinnacle_event_id": "1640512270", "starts_ms": 1795282200000.0, "betway_price": 1.83, "betway_line": 1.5, "fair_bet": 0.59367, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 8.64}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795281719.5966597, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795281765.95017, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795281813.2278843, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795281860.069811, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795281909.6912227, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795281957.9910316, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795282005.3940363, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795282053.0363154, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795282099.6575584, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795282148.4947128, "fair_close": 0.5936654861785039}
+{"type": "close", "key": "spread:7344210066hcp=1.5~1714", "at": 1795282194.9367268, "fair_close": 0.5936654861785039}
+{"type": "bet", "key": "spread:73432174223hcp=3.5~1715", "placed_at": 1795283389.4368827, "delay_sec": 7.4, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 3.5, "pinnacle_event_id": "1640512284", "starts_ms": 1795284000000.0, "betway_price": 1.94, "betway_line": -3.5, "fair_bet": 0.55049, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.8}
+{"type": "bet", "key": "spread:73432174223hcp=2.5~1715", "placed_at": 1795283389.4374886, "delay_sec": 7.4, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 2.5, "pinnacle_event_id": "1640512284", "starts_ms": 1795284000000.0, "betway_price": 1.82, "betway_line": -2.5, "fair_bet": 0.59162, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 7.68}
+{"type": "bet", "key": "spread:73432174223hcp=1.5~1715", "placed_at": 1795283392.9100342, "delay_sec": 10.9, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640512284", "starts_ms": 1795284000000.0, "betway_price": 1.71, "betway_line": -1.5, "fair_bet": 0.62261, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.47}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283414.300203, "fair_close": 0.5474428115044343}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283414.3020804, "fair_close": 0.5889614854157116}
+{"type": "close", "key": "spread:73432174223hcp=1.5~1715", "at": 1795283414.3042543, "fair_close": 0.6203946803978465}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283460.9027255, "fair_close": 0.5441383073108731}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283460.904094, "fair_close": 0.5857186472212551}
+{"type": "close", "key": "spread:73432174223hcp=1.5~1715", "at": 1795283460.9051166, "fair_close": 0.6174136660910414}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283507.053224, "fair_close": 0.5387387832993398}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283507.054246, "fair_close": 0.5802053490162022}
+{"type": "close", "key": "spread:73432174223hcp=1.5~1715", "at": 1795283507.0551589, "fair_close": 0.6112667478066478}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283554.5148005, "fair_close": 0.5603312724621419}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283554.5216444, "fair_close": 0.5951120705985241}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283600.8383102, "fair_close": 0.5603312724621419}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283600.8442848, "fair_close": 0.5951120705985241}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283646.969792, "fair_close": 0.5603312724621419}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283646.9704769, "fair_close": 0.5951120705985241}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283694.8183093, "fair_close": 0.5603312724621419}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283694.8192744, "fair_close": 0.5951120705985241}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283756.3155782, "fair_close": 0.5603312724621419}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283756.319036, "fair_close": 0.5951120705985241}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283803.022332, "fair_close": 0.5603312724621419}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283803.030314, "fair_close": 0.5951120705985241}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283850.0772307, "fair_close": 0.5573951698216922}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283850.0811863, "fair_close": 0.5924844993017706}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283896.7722921, "fair_close": 0.5573951698216922}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283896.7748318, "fair_close": 0.5924844993017706}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283943.822514, "fair_close": 0.5573951698216922}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283943.8235571, "fair_close": 0.5924844993017706}
+{"type": "close", "key": "spread:73432174223hcp=3.5~1715", "at": 1795283989.97025, "fair_close": 0.5573951698216922}
+{"type": "close", "key": "spread:73432174223hcp=2.5~1715", "at": 1795283989.9723425, "fair_close": 0.5924844993017706}
+{"type": "bet", "key": "spread:74266574223hcp=-19.5~1714", "placed_at": 1795285652.112417, "delay_sec": 193.9, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -19.5, "pinnacle_event_id": "1640855517", "starts_ms": 1795285800000.0, "betway_price": 1.85, "betway_line": -19.5, "fair_bet": 0.58833, "comparable": false, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.84}
+{"type": "bet", "key": "spread:74835036223hcp=8.5~1714", "placed_at": 1795287713.5903165, "delay_sec": 494.5, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 8.5, "pinnacle_event_id": "1640515619", "starts_ms": 1795287600000.0, "betway_price": 1.8, "betway_line": 8.5, "fair_bet": 0.60583, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 9.05}
+{"type": "bet", "key": "spread:72319242223hcp=-22.5~1715", "placed_at": 1795287806.1134138, "delay_sec": 22.0, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -22.5, "pinnacle_event_id": "1640512322", "starts_ms": 1795289400000.0, "betway_price": 1.81, "betway_line": 22.5, "fair_bet": 0.58646, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.15}
+{"type": "bet", "key": "spread:72319238223hcp=-6.5~1714", "placed_at": 1795288364.452898, "delay_sec": 44.7, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -6.5, "pinnacle_event_id": "1640513897", "starts_ms": 1795289400000.0, "betway_price": 1.86, "betway_line": -6.5, "fair_bet": 0.57388, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.74}
+{"type": "bet", "key": "spread:77031538223hcp=-31.5~1715", "placed_at": 1795694344.2899485, "delay_sec": 18.7, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -31.5, "pinnacle_event_id": "1641123999", "starts_ms": 1795694400000.0, "betway_price": 1.85, "betway_line": 31.5, "fair_bet": 0.59758, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 10.55}
+{"type": "close", "key": "spread:77031538223hcp=-31.5~1715", "at": 1795694362.3146248, "fair_close": 0.5908639061642008}
+{"type": "close", "key": "spread:77031538223hcp=-31.5~1715", "at": 1795694411.14902, "fair_close": 0.5864644096629049}
+{"type": "bet", "key": "spread:72641294223hcp=11.5~1715", "placed_at": 1795695325.9908788, "delay_sec": 11.9, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 11.5, "pinnacle_event_id": "1640720320", "starts_ms": 1795698000000.0, "betway_price": 1.88, "betway_line": -11.5, "fair_bet": 0.57577, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.24}
+{"type": "close", "key": "spread:72641294223hcp=11.5~1715", "at": 1795697708.2495914, "fair_close": 0.5673892259053027}
+{"type": "close", "key": "spread:72641294223hcp=11.5~1715", "at": 1795697758.7417448, "fair_close": 0.5673892259053027}
+{"type": "close", "key": "spread:72641294223hcp=11.5~1715", "at": 1795697815.77257, "fair_close": 0.5673892259053027}
+{"type": "close", "key": "spread:72641294223hcp=11.5~1715", "at": 1795697924.2311387, "fair_close": 0.5673892259053027}
+{"type": "close", "key": "spread:72641294223hcp=11.5~1715", "at": 1795697974.9889457, "fair_close": 0.5575733887939344}
+{"type": "close", "key": "spread:72641294223hcp=11.5~1715", "at": 1795698025.1139152, "fair_close": 0.5533363035472691}
+{"type": "bet", "key": "spread:75214254223hcp=-11.5~1714", "placed_at": 1795698915.892097, "delay_sec": 9.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -11.5, "pinnacle_event_id": "1640723946", "starts_ms": 1795710600000.0, "betway_price": 1.88, "betway_line": -11.5, "fair_bet": 0.5663, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.46}
+{"type": "bet", "key": "spread:7511000066hcp=-1.5~1715", "placed_at": 1795707127.520328, "delay_sec": 5.6, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 1, "pin_key": -1.5, "pinnacle_event_id": "1640720370", "starts_ms": 1795708800000.0, "betway_price": 1.77, "betway_line": 1.5, "fair_bet": 0.61853, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 9.48}
+{"type": "bet", "key": "money_line:75110000645", "placed_at": 1795707130.4758284, "delay_sec": 8.6, "sport": "basketball", "line_type": "money_line", "outcome": "away", "period": 1, "pin_key": null, "pinnacle_event_id": "1640720370", "starts_ms": 1795708800000.0, "betway_price": 2, "betway_line": null, "fair_bet": 0.54746, "comparable": true, "stake": 300.0, "reversed": false, "alt": true, "ev": 9.49}
+{"type": "bet", "key": "spread:75109994223hcp=-3.5~1715", "placed_at": 1795707947.38617, "delay_sec": 7.2, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -3.5, "pinnacle_event_id": "1640720369", "starts_ms": 1795708800000.0, "betway_price": 1.83, "betway_line": 3.5, "fair_bet": 0.5812, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.36}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708125.3874273, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708125.3884087, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708126.9215622, "fair_close": 0.5441443667824756}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708183.2415965, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708183.244213, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708185.0828915, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708242.7980273, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708242.8029132, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708245.6217902, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708296.4332647, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708296.4343343, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708299.8818688, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708351.80469, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708351.8062518, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708353.1870031, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708404.3938882, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708404.4039462, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708407.0072715, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708458.6433694, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708458.6445634, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708460.960616, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708515.549616, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708515.553589, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708517.6215954, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708570.8798954, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708570.8825996, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708572.716946, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708631.9959512, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708631.9980538, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708633.5958352, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708684.0758047, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708684.0776606, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708686.034621, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708737.6514823, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708737.6617532, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708739.3205125, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:7511000066hcp=-1.5~1715", "at": 1795708789.698149, "fair_close": 0.5978085467000109}
+{"type": "close", "key": "money_line:75110000645", "at": 1795708789.700044, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:75109994223hcp=-3.5~1715", "at": 1795708791.4796243, "fair_close": 0.5099725961174647}
+{"type": "close", "key": "spread:75214254223hcp=-11.5~1714", "at": 1795710499.4684525, "fair_close": 0.5502581516087609}
+{"type": "close", "key": "spread:75214254223hcp=-11.5~1714", "at": 1795710553.446837, "fair_close": 0.5502581516087609}
+{"type": "close", "key": "spread:75214254223hcp=-11.5~1714", "at": 1795710616.796188, "fair_close": 0.5502581516087609}
+{"type": "bet", "key": "spread:75110002223hcp=2.5~1715", "placed_at": 1795710964.0619829, "delay_sec": 17.2, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 2.5, "pinnacle_event_id": "1640723957", "starts_ms": 1795712400000.0, "betway_price": 1.85, "betway_line": -2.5, "fair_bet": 0.5812, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 7.52}
+{"type": "close", "key": "spread:75110002223hcp=2.5~1715", "at": 1795712259.4944723, "fair_close": 0.521113192351514}
+{"type": "close", "key": "spread:75110002223hcp=2.5~1715", "at": 1795712407.1470628, "fair_close": 0.5623802750190704}
+{"type": "bet", "key": "spread:75214578223hcp=-17.5~1714", "placed_at": 1795717563.8332636, "delay_sec": 3963.0, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -17.5, "pinnacle_event_id": "1640723967", "starts_ms": 1795716000000.0, "betway_price": 1.85, "betway_line": -17.5, "fair_bet": 0.58833, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.84}
+{"type": "bet", "key": "spread:72644074223hcp=13.5~1714", "placed_at": 1795788972.8771415, "delay_sec": 7579.3, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 13.5, "pinnacle_event_id": "1640788271", "starts_ms": 1795798800000.0, "betway_price": 1.92, "betway_line": 13.5, "fair_bet": 0.57766, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 10.91}
+{"type": "bet", "key": "spread:73063642223hcp=-1.5~1715", "placed_at": 1795791389.465273, "delay_sec": 7.5, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -1.5, "pinnacle_event_id": "1640788260", "starts_ms": 1795797000000.0, "betway_price": 1.8, "betway_line": 1.5, "fair_bet": 0.58646, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 5.56}
+{"type": "bet", "key": "spread:73063642223hcp=2.5~1715", "placed_at": 1795795738.7189133, "delay_sec": 10.5, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 2.5, "pinnacle_event_id": "1640788260", "starts_ms": 1795797000000.0, "betway_price": 1.88, "betway_line": -2.5, "fair_bet": 0.57766, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.6}
+{"type": "bet", "key": "spread:74238622223hcp=14.5~1715", "placed_at": 1795796059.686128, "delay_sec": 13.1, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 14.5, "pinnacle_event_id": "1640788277", "starts_ms": 1795798800000.0, "betway_price": 1.87, "betway_line": -14.5, "fair_bet": 0.60986, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 14.04}
+{"type": "bet", "key": "spread:7423862266hcp=8.5~1714", "placed_at": 1795797140.7897303, "delay_sec": 289.0, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 1, "pin_key": 8.5, "pinnacle_event_id": "1640788277", "starts_ms": 1795798800000.0, "betway_price": 1.89, "betway_line": 8.5, "fair_bet": 0.5566, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 5.2}
+{"type": "close", "key": "spread:72644074223hcp=13.5~1714", "at": 1795798686.9657369, "fair_close": 0.49002740385030896}
+{"type": "close", "key": "spread:74238622223hcp=14.5~1715", "at": 1795798688.3224523, "fair_close": 0.542012544415914}
+{"type": "close", "key": "spread:7423862266hcp=8.5~1714", "at": 1795798688.324544, "fair_close": 0.5088863474738813}
+{"type": "close", "key": "spread:72644074223hcp=13.5~1714", "at": 1795798737.1848063, "fair_close": 0.5322331765796616}
+{"type": "close", "key": "spread:74238622223hcp=14.5~1715", "at": 1795798738.4717095, "fair_close": 0.542012544415914}
+{"type": "close", "key": "spread:7423862266hcp=8.5~1714", "at": 1795798738.473398, "fair_close": 0.5088863474738813}
+{"type": "close", "key": "spread:72644074223hcp=13.5~1714", "at": 1795798787.6578026, "fair_close": 0.5199624246244505}
+{"type": "close", "key": "spread:74238622223hcp=14.5~1715", "at": 1795798788.8974848, "fair_close": 0.542012544415914}
+{"type": "close", "key": "spread:7423862266hcp=8.5~1714", "at": 1795798788.898615, "fair_close": 0.5088863474738813}
+{"type": "bet", "key": "spread:76966060223hcp=9.5~1714", "placed_at": 1795799853.5768209, "delay_sec": 21.8, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 9.5, "pinnacle_event_id": "1640836434", "starts_ms": 1795813200000.0, "betway_price": 1.89, "betway_line": 9.5, "fair_bet": 0.57483, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.64}
+{"type": "bet", "key": "spread:72644036223hcp=6.5~1714", "placed_at": 1795799950.3876014, "delay_sec": 12.7, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 6.5, "pinnacle_event_id": "1640788284", "starts_ms": 1795800600000.0, "betway_price": 1.85, "betway_line": 6.5, "fair_bet": 0.5754, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.45}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795799965.8880007, "fair_close": 0.5871000406640519}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800015.6867218, "fair_close": 0.5877998303759154}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800064.9125767, "fair_close": 0.5807202481310174}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800114.0968916, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800163.7497737, "fair_close": 0.5658831848035606}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800214.3171022, "fair_close": 0.5658831848035606}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800263.214682, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800311.8270078, "fair_close": 0.5658831848035606}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800361.2485678, "fair_close": 0.5658831848035606}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800409.896252, "fair_close": 0.5658831848035606}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800459.634298, "fair_close": 0.5658831848035606}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800508.2884634, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800556.920547, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "spread:72644036223hcp=6.5~1714", "at": 1795800606.7798636, "fair_close": 0.5658831848035606}
+{"type": "bet", "key": "spread:72703284223hcp=-13.5~1714", "placed_at": 1795839421.612692, "delay_sec": 8.8, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -13.5, "pinnacle_event_id": "1640850594", "starts_ms": 1795840800000.0, "betway_price": 1.85, "betway_line": -13.5, "fair_bet": 0.5858, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 8.37}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840104.8065593, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840153.4020784, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840201.9667535, "fair_close": 0.527723841125445}
+{"type": "bet", "key": "spread:72840156223hcp=1.5~1715", "placed_at": 1795840244.6154845, "delay_sec": 12.2, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640861020", "starts_ms": 1795847400000.0, "betway_price": 1.79, "betway_line": -1.5, "fair_bet": 0.59526, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.55}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840299.7294364, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840348.1464434, "fair_close": 0.527723841125445}
+{"type": "bet", "key": "spread:72840156223hcp=3.5~1715", "placed_at": 1795840350.4400237, "delay_sec": 10.5, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 3.5, "pinnacle_event_id": "1640861020", "starts_ms": 1795847400000.0, "betway_price": 1.89, "betway_line": -3.5, "fair_bet": 0.56448, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.69}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840396.849461, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840445.4754825, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840495.4181786, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840544.1490185, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840593.0295334, "fair_close": 0.527723841125445}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840641.496481, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840689.7097979, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840738.53866, "fair_close": 0.5267104708286231}
+{"type": "close", "key": "spread:72703284223hcp=-13.5~1714", "at": 1795840790.1973739, "fair_close": 0.5267104708286231}
+{"type": "bet", "key": "money_line:735295402195", "placed_at": 1795863098.3140492, "delay_sec": 6792.4, "sport": "basketball", "line_type": "money_line", "outcome": "away", "period": 0, "pin_key": null, "pinnacle_event_id": "1640887968", "starts_ms": 1795869000000.0, "betway_price": 2.6, "betway_line": null, "fair_bet": 0.4307, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 11.98}
+{"type": "bet", "key": "spread:75110008223hcp=-3.5~1714", "placed_at": 1795866599.1040373, "delay_sec": 513.2, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -3.5, "pinnacle_event_id": "1640863884", "starts_ms": 1795867800000.0, "betway_price": 1.81, "betway_line": -3.5, "fair_bet": 0.59272, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 7.28}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867110.4039285, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867159.9349449, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867209.6203747, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867265.0448565, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867317.8315, "fair_close": 0.5481287149259595}
+{"type": "bet", "key": "spread:73529540223hcp=-4.5~1714", "placed_at": 1795867364.8045902, "delay_sec": 13.2, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -4.5, "pinnacle_event_id": "1640887968", "starts_ms": 1795869000000.0, "betway_price": 1.83, "betway_line": -4.5, "fair_bet": 0.58339, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.76}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867369.9684122, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867421.4026752, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867487.1458192, "fair_close": 0.5481287149259595}
+{"type": "bet", "key": "spread:73529540223hcp=-5.5~1714", "placed_at": 1795867495.2804227, "delay_sec": 18.4, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": -5.5, "pinnacle_event_id": "1640887968", "starts_ms": 1795869000000.0, "betway_price": 1.83, "betway_line": -5.5, "fair_bet": 0.58339, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 6.76}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867541.3715894, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867590.243834, "fair_close": 0.5481287149259595}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867638.9237216, "fair_close": 0.5575733887939344}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867688.147521, "fair_close": 0.5575733887939344}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867736.8746548, "fair_close": 0.5575733887939344}
+{"type": "close", "key": "spread:75110008223hcp=-3.5~1714", "at": 1795867787.1250033, "fair_close": 0.5575733887939344}
+{"type": "bet", "key": "spread:73466376223hcp=1.5~1714", "placed_at": 1795867982.923488, "delay_sec": 13.2, "sport": "basketball", "line_type": "spread", "outcome": "home", "period": 0, "pin_key": 1.5, "pinnacle_event_id": "1640911799", "starts_ms": 1795881600000.0, "betway_price": 1.83, "betway_line": 1.5, "fair_bet": 0.59904, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 9.62}
+{"type": "bet", "key": "money_line:734663762194", "placed_at": 1795867982.9241586, "delay_sec": 13.2, "sport": "basketball", "line_type": "money_line", "outcome": "home", "period": 0, "pin_key": null, "pinnacle_event_id": "1640911799", "starts_ms": 1795881600000.0, "betway_price": 1.91, "betway_line": null, "fair_bet": 0.57126, "comparable": true, "stake": 300.0, "reversed": false, "alt": false, "ev": 9.11}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868631.1591327, "fair_close": 0.26832422867479144}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868631.160594, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868683.734935, "fair_close": 0.26832422867479144}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868683.7364528, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868733.0220053, "fair_close": 0.26832422867479144}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868733.0226023, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868781.999129, "fair_close": 0.26832422867479144}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868782.0038376, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868832.0463111, "fair_close": 0.26832422867479144}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868832.047473, "fair_close": 0.5650328741970233}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868881.570755, "fair_close": 0.27335705930661897}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868881.5713518, "fair_close": 0.5619737969923613}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868933.2934847, "fair_close": 0.27335705930661897}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868933.294604, "fair_close": 0.5619737969923613}
+{"type": "close", "key": "money_line:735295402195", "at": 1795868983.606785, "fair_close": 0.31280223065098794}
+{"type": "close", "key": "spread:73529540223hcp=-4.5~1714", "at": 1795868983.6079519, "fair_close": 0.5754039235894665}
+{"type": "close", "key": "spread:73529540223hcp=-5.5~1714", "at": 1795868983.6287017, "fair_close": 0.5343468758170702}
+{"type": "bet", "key": "spread:73529540223hcp=-6.5~1715", "placed_at": 1795869011.0600607, "delay_sec": 12.3, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": -6.5, "pinnacle_event_id": "1640887968", "starts_ms": 1795869000000.0, "betway_price": 1.9, "betway_line": 6.5, "fair_bet": 0.56398, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 7.16}
+{"type": "bet", "key": "spread:73529536223hcp=4.5~1715", "placed_at": 1795869267.4633877, "delay_sec": 10.4, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 4.5, "pinnacle_event_id": "1640887995", "starts_ms": 1795870800000.0, "betway_price": 1.78, "betway_line": -4.5, "fair_bet": 0.60148, "comparable": true, "stake": 100.0, "reversed": false, "alt": false, "ev": 7.06}
+{"type": "bet", "key": "spread:7352953666hcp=3.5~1715", "placed_at": 1795869802.1758013, "delay_sec": 7.3, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 1, "pin_key": 3.5, "pinnacle_event_id": "1640887995", "starts_ms": 1795870800000.0, "betway_price": 1.83, "betway_line": -3.5, "fair_bet": 0.58111, "comparable": true, "stake": 100.0, "reversed": false, "alt": true, "ev": 6.34}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870394.8345716, "fair_close": 0.5771651880240509}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870394.8356369, "fair_close": 0.5087275504064321}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870445.3122435, "fair_close": 0.6215624030539733}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870445.3130548, "fair_close": 0.5448157947782128}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870494.4091136, "fair_close": 0.6215624030539733}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870494.4100313, "fair_close": 0.5448157947782128}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870543.6490543, "fair_close": 0.6193529324304647}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870543.6497574, "fair_close": 0.5448157947782128}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870593.2348938, "fair_close": 0.6193529324304647}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870593.2357774, "fair_close": 0.5448157947782128}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870642.0428727, "fair_close": 0.6193529324304647}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870642.0437272, "fair_close": 0.5448157947782128}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870691.686906, "fair_close": 0.6193529324304647}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870691.6878872, "fair_close": 0.5448157947782128}
+{"type": "close", "key": "spread:73529536223hcp=4.5~1715", "at": 1795870740.0492141, "fair_close": 0.6193529324304647}
+{"type": "close", "key": "spread:7352953666hcp=3.5~1715", "at": 1795870740.0498698, "fair_close": 0.5448157947782128}
+{"type": "bet", "key": "spread:73466384223hcp=13.5~1715", "placed_at": 1795872608.3066454, "delay_sec": 110.5, "sport": "basketball", "line_type": "spread", "outcome": "away", "period": 0, "pin_key": 13.5, "pinnacle_event_id": "1640888038", "starts_ms": 1795874400000.0, "betway_price": 1.81, "betway_line": -13.5, "fair_bet": 0.59488, "comparable": false, "stake": 100.0, "reversed": false, "alt": true, "ev": 7.67}

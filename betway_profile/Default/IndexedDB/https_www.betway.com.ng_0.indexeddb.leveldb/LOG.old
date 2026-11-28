@@ -1,25 +1,14 @@
-2026/11/15-04:26:58.027 1588 Reusing MANIFEST C:\Users\HomePC\DOCUMENTS\betwaypregame\betway_profile\Default\IndexedDB\https_www.betway.com.ng_0.indexeddb.leveldb/MANIFEST-000001
-2026/11/15-04:26:58.028 1588 Recovering log #977
-2026/11/15-04:26:58.030 1588 Reusing old log C:\Users\HomePC\DOCUMENTS\betwaypregame\betway_profile\Default\IndexedDB\https_www.betway.com.ng_0.indexeddb.leveldb/000977.log 
-2026/11/15-04:26:58.030 1588 Delete type=2 #975
-2026/11/15-04:26:58.049 297c Level-0 table #982: started
-2026/11/15-04:26:58.052 297c Level-0 table #982: 2606 bytes OK
-2026/11/15-04:26:58.054 297c Delete type=0 #977
-2026/11/15-04:26:58.057 239c Manual compaction at level-0 from ' \x0f\x01\x00\x00\x00' @ 72057594037927935 : 1 .. ' \x10\x01\x00\x00\x00' @ 0 : 0; will stop at ' \x0f\x01\x00\x00\x05' @ 5689 : 1
-2026/11/15-04:26:58.057 239c Compacting 1@0 + 1@1 files
-2026/11/15-04:26:58.062 239c Generated table #983@0: 124 keys, 3848 bytes
-2026/11/15-04:26:58.062 239c Compacted 1@0 + 1@1 files => 3848 bytes
-2026/11/15-04:26:58.064 239c compacted to: files[ 0 1 1 0 0 0 0 ]
-2026/11/15-04:26:58.064 239c Delete type=2 #982
-2026/11/15-04:26:58.065 239c Manual compaction at level-0 from ' \x0f\x01\x00\x00\x05' @ 5689 : 1 .. ' \x10\x01\x00\x00\x00' @ 0 : 0; will stop at (end)
-2026/11/15-04:26:59.210 239c Level-0 table #985: started
-2026/11/15-04:26:59.213 239c Level-0 table #985: 2413 bytes OK
-2026/11/15-04:26:59.216 239c Delete type=2 #979
-2026/11/15-04:26:59.216 239c Delete type=0 #981
-2026/11/15-04:26:59.216 239c Manual compaction at level-0 from ' \x10\x01\x00\x00\x00' @ 72057594037927935 : 1 .. ' \x11\x01\x00\x00\x00' @ 0 : 0; will stop at ' \x10\x01\x00\x00\x05' @ 5720 : 1
-2026/11/15-04:26:59.216 239c Compacting 1@0 + 1@1 files
-2026/11/15-04:26:59.220 239c Generated table #986@0: 124 keys, 3832 bytes
-2026/11/15-04:26:59.220 239c Compacted 1@0 + 1@1 files => 3832 bytes
-2026/11/15-04:26:59.222 239c compacted to: files[ 0 1 1 0 0 0 0 ]
-2026/11/15-04:26:59.223 239c Delete type=2 #985
-2026/11/15-04:26:59.223 239c Manual compaction at level-0 from ' \x10\x01\x00\x00\x05' @ 5720 : 1 .. ' \x11\x01\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/28-23:05:05.484 4228 Reusing MANIFEST C:\Users\HomePC\DOCUMENTS\betwaypregame\betway_profile\Default\IndexedDB\https_www.betway.com.ng_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/28-23:05:05.485 4228 Recovering log #1169
+2026/11/28-23:05:05.486 4228 Reusing old log C:\Users\HomePC\DOCUMENTS\betwaypregame\betway_profile\Default\IndexedDB\https_www.betway.com.ng_0.indexeddb.leveldb/001169.log 
+2026/11/28-23:05:05.486 4228 Delete type=2 #1167
+2026/11/28-23:05:05.511 1c28 Level-0 table #1174: started
+2026/11/28-23:05:05.517 1c28 Level-0 table #1174: 667 bytes OK
+2026/11/28-23:05:05.520 1c28 Delete type=0 #1169
+2026/11/28-23:05:05.523 4228 Manual compaction at level-0 from ' C\x01\x00\x00\x00' @ 72057594037927935 : 1 .. ' D\x01\x00\x00\x00' @ 0 : 0; will stop at ' C\x01\x00\x00\x05' @ 6797 : 1
+2026/11/28-23:05:05.523 4228 Compacting 1@0 + 1@1 files
+2026/11/28-23:05:05.526 4228 Generated table #1175@0: 125 keys, 3755 bytes
+2026/11/28-23:05:05.527 4228 Compacted 1@0 + 1@1 files => 3755 bytes
+2026/11/28-23:05:05.529 4228 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-23:05:05.530 4228 Delete type=2 #1174
+2026/11/28-23:05:05.532 4228 Manual compaction at level-0 from ' C\x01\x00\x00\x05' @ 6797 : 1 .. ' D\x01\x00\x00\x00' @ 0 : 0; will stop at (end)

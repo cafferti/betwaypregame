@@ -21,6 +21,7 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
+import bets_explorer
 import controls
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -104,6 +105,7 @@ def state_payload():
         "run_requested": st["run"],
         "markets": st["markets"],
         "stakes": st["stakes"],
+        "filters": controls.filter_values(st),
         "server_time": int(time.time() * 1000),
     }
 
@@ -167,6 +169,24 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_header("Cache-Control", "no-store")
                 self.end_headers()
                 self.wfile.write(body)
+            elif path in ("/report", "/report.html"):
+                body = bets_explorer.page_html(controls.token()).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(body)
+            elif path == "/api/bets":
+                if not self._authorized():
+                    return self._json(401, {"error": "bad token — reload the page"})
+                body = json.dumps(bets_explorer.api_payload()).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(body)
             elif path == "/api/state":
                 if not self._authorized():
                     return self._json(401, {"error": "bad token — reload the page"})
@@ -210,6 +230,19 @@ class Handler(BaseHTTPRequestHandler):
             path = self.path.split("?")[0]
             if path == "/api/toggle":
                 controls.set_market(str(body.get("key")), bool(body.get("on")))
+                return self._json(200, state_payload())
+            if path == "/api/filter":
+                try:
+                    if body.get("reset") is not None:
+                        controls.reset_filters(
+                            None if body["reset"] == "all" else str(body["reset"])
+                        )
+                    else:
+                        controls.set_filter(str(body.get("key")), body.get("value"))
+                except KeyError:
+                    return self._json(400, {"error": "unknown filter"})
+                except (TypeError, ValueError) as e:
+                    return self._json(400, {"error": str(e)})
                 return self._json(200, state_payload())
             if path == "/api/stake":
                 try:

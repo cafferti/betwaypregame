@@ -1,6 +1,11 @@
 from difflib import SequenceMatcher
-from engineoddsretriever import resolve_live_bet_target, resolve_live_moneyline, MAX_LINE_GAP
+from engineoddsretriever import (
+    resolve_live_bet_target,
+    resolve_live_moneyline,
+    MAX_LINE_GAP,
+)
 import controls
+import altlines
 
 SPORT_ID_SOCCER = "1"
 SPORT_ID_BASKETBALL = "3"
@@ -20,24 +25,23 @@ REVERSE_MONEYLINE_SPORTS = {"football"}
 
 # A reversed bet is only placed when the reversed side's Betway odds are BELOW the cap;
 # at or above it the bet is skipped. A sport that isn't listed has no cap.
-REVERSE_MAX_ODDS = {"football": 2.7}
+# (the odds cap is the dashboard filter "reverse_max_odds")
 
 # Reverse only when the OTHER side is the favourite on BETWAY (its Betway price is lower than
 # the signalled side's Betway price); otherwise the ORIGINAL side is bet.
-REVERSE_ONLY_WHEN_FAVOURITE = True
+# (on/off is the dashboard filter "reverse_only_fav")
 
 # EXPERIMENT: basketball totals may use a Betway line up to this far from
 # Pinnacle's line (all other categories keep the engine's MAX_LINE_GAP).
-BASKETBALL_TOTAL_MAX_LINE_GAP = 7.0
+# (dashboard filter "bb_total_gap")
 
 # Football spreads: Betway only offers a few lines per match, so use the Betway line
 # CLOSEST to Pinnacle's, as long as it is within this many goals.
-FOOTBALL_SPREAD_MAX_LINE_GAP = 1.0
-FOOTBALL_TOTAL_MAX_LINE_GAP = 1.0  # same idea for football overs / unders
+# (dashboard filters "fb_spread_gap" and "fb_total_gap")
 
 # Basketball spreads: how far the Betway line may be from Pinnacle's, in the bet side's own
 # points. (down, up when Pinnacle's line is positive, up when it is negative); "up" = easier.
-BASKETBALL_SPREAD_WINDOW = (3.0, 6.0, 3.0)
+# (dashboard filters "bb_spread_down", "bb_spread_up_pos", "bb_spread_up_neg")
 
 # Football spread rules, judged on the line actually bet and on Betway's 1X2 prices:
 #  * a NEGATIVE line (the team starts a goal or more behind) only on the favourite;
@@ -45,13 +49,16 @@ BASKETBALL_SPREAD_WINDOW = (3.0, 6.0, 3.0)
 #  * a POSITIVE line on the underdog: when the two teams' win odds are MORE than
 #    FOOTBALL_UNDERDOG_ODDS_GAP apart (a lopsided match) it must be +1 or more; in a close
 #    match (gap within that) any positive line, e.g. +0.5, is accepted.
-FOOTBALL_SPREAD_RULES_ENABLED = True
-FOOTBALL_UNDERDOG_ODDS_GAP = 0.5
-FOOTBALL_UNDERDOG_MIN_LINE_IF_LOPSIDED = 1.0
+# (dashboard filters "fb_spread_rules", "fb_underdog_gap", "fb_underdog_min_line")
+
+# When Betway's line differs from the alert's line, the EV must be worked out against Pinnacle's
+# price on BETWAY'S line (taken from the events API). If Pinnacle does not price that line, only a
+# Betway line that is the same or EASIER than the alert's is allowed (a harder one is skipped).
+# (dashboard filter "price_on_betway_line")
 
 # Pinnacle also posts corners / bookings markets. They are not goals markets, so they must
 # never be matched to a Betway goals market (that is how wrong bets were placed).
-BLOCK_ALT_STAT_MARKETS = True
+# (dashboard filter "block_alt_stat")
 
 # Only full-game alerts are bet (period 0) unless the Betway market names are known.
 # Football: 1 = first half, 2 = second half.
@@ -77,7 +84,11 @@ def betway_market_names(sport, line_type, period):
         return None
     if sport == "basketball":
         if period == 0:
-            return {"handicap (incl. overtime)"} if line_type == "spread" else {"total (incl. overtime)"}
+            return (
+                {"handicap (incl. overtime)"}
+                if line_type == "spread"
+                else {"total (incl. overtime)"}
+            )
         # alert period numbers: 1 / 2 = halves, 3 / 4 / 5 / 6 = quarters 1 / 2 / 3 / 4
         part = {
             1: "1st half",
@@ -88,7 +99,9 @@ def betway_market_names(sport, line_type, period):
             6: "4th quarter",
         }.get(period)
         if part:
-            return {f"{part} - handicap"} if line_type == "spread" else {f"{part} - total"}
+            return (
+                {f"{part} - handicap"} if line_type == "spread" else {f"{part} - total"}
+            )
     if sport == "football" and line_type == "total" and period == 0:
         return {"total", "[total goals]"}
     return None
@@ -101,9 +114,19 @@ def betway_moneyline_names(sport, period):
     the 2-way market that, like Pinnacle's, refunds a tie.
     """
     if sport == "football":
-        return {1: {"[1st half] - [win/draw/win]"}, 2: {"[2nd half] - [win/draw/win]"}}.get(period)
+        return {
+            1: {"[1st half] - [win/draw/win]"},
+            2: {"[2nd half] - [win/draw/win]"},
+        }.get(period)
     if sport == "basketball":
-        part = {1: "1st half", 2: "2nd half", 3: "1st quarter", 4: "2nd quarter", 5: "3rd quarter", 6: "4th quarter"}.get(period)
+        part = {
+            1: "1st half",
+            2: "2nd half",
+            3: "1st quarter",
+            4: "2nd quarter",
+            5: "3rd quarter",
+            6: "4th quarter",
+        }.get(period)
         return {f"{part} - draw no bet"} if part else None
     return None
 
@@ -122,23 +145,12 @@ _PERIOD_LABEL = {
 
 # Safety net for football and basketball spreads / totals: an EV above this is almost certainly a wrong
 # line or the wrong selection (it happened: 131%), so the bet is skipped. None = off.
-MAX_LINE_EV_PERCENT = 60.0
+# (dashboard filter "max_line_ev")
 
 # Per-category (sport, line_type, side) -> (min_ev_percent, max_nvp).
 # side is "over"/"under" for totals, "+"/"-" for spreads, None for moneyline.
 # A missing or None entry means that category is EXCLUDED — no bets placed.
-CATEGORY_THRESHOLDS = {
-    ("basketball", "total", "over"): (4.0, 2.5),
-    ("basketball", "total", "under"): (4.0, 2.5),  # unders now enabled (same criteria as overs)
-    ("basketball", "spread", "+"): (5.0, 2.5),
-    ("basketball", "spread", "-"): (6.0, 2.5),
-    ("basketball", "money_line", None): (7.0, 2.5),
-    ("football", "money_line", None): (6.0, 2.7),
-    ("football", "total", "over"): (4.0, 2.5),
-    ("football", "total", "under"): (4.0, 2.5),  # unders now enabled (same criteria as overs)
-    ("football", "spread", "+"): (5.0, 2.5),
-    ("football", "spread", "-"): (5.0, 2.5),  # now enabled (same criteria as "+" spreads)
-}
+# The per-category minimum EV and maximum NVP are dashboard filters (controls.FILTER_SPECS, keys "ev:..." / "nvp:...").
 
 
 class Stats:
@@ -307,7 +319,11 @@ def _get_category_thresholds(sport: str, line_type: str, outcome_label: str, poi
     else:
         return None
 
-    return CATEGORY_THRESHOLDS.get(key)
+    sport_, lt_, side_ = key
+    suffix = f"{sport_}:{lt_}:{side_ or 'ml'}"
+    if f"ev:{suffix}" not in controls.FILTER_BY_KEY:
+        return None  # not a supported category
+    return controls.fv(f"ev:{suffix}"), controls.fv(f"nvp:{suffix}")
 
 
 def find_matching_betway_event(
@@ -419,7 +435,9 @@ def _moneyline_lookup(betway_row: dict, pinnacle_event: dict, sport: str, period
     live Betway lookup of the half / quarter market otherwise."""
     if period == 0:
         price, o = find_betway_price_moneyline(betway_row, pinnacle_event, sport)
-        return (None, None) if price is None else (price, _moneyline_placement_fields(o))
+        return (
+            (None, None) if price is None else (price, _moneyline_placement_fields(o))
+        )
     names = betway_moneyline_names(sport, period)
     if not names:
         return None, None
@@ -430,7 +448,11 @@ def _moneyline_lookup(betway_row: dict, pinnacle_event: dict, sport: str, period
         pinnacle_event.get("away"),
         names,
     )
-    return (None, None) if live is None else (live["priceDec"], _live_placement_fields(live))
+    return (
+        (None, None)
+        if live is None
+        else (live["priceDec"], _live_placement_fields(live))
+    )
 
 
 def _moneyline_placement_fields(matched_outcome: dict) -> dict:
@@ -466,7 +488,9 @@ def _own_line(pinnacle_event: dict, outcome_label: str) -> float:
     return -p if outcome_label == "away" else p
 
 
-def _reverse_is_favourite(betway_row, pinnacle_event, sport, period, outcome_label, original_price) -> bool:
+def _reverse_is_favourite(
+    betway_row, pinnacle_event, sport, period, outcome_label, original_price
+) -> bool:
     """True when the opposite side has the LOWER Betway price than the signalled side."""
     flipped = "away" if outcome_label == "home" else "home"
     rev_price, _fields = _moneyline_lookup(
@@ -489,7 +513,9 @@ def _football_spread_blocked(betway_row, pinnacle_event, outcome_label, line):
         betway_row, dict(pinnacle_event, outcome=other_label), "football"
     )
     if own_price is None or other_price is None:
-        return "football spread rule: no Betway 1X2 price to tell the favourite — skipped"
+        return (
+            "football spread rule: no Betway 1X2 price to tell the favourite — skipped"
+        )
     favourite = own_price < other_price
     gap = abs(own_price - other_price)
     seen = f"(Betway win odds {own_price} vs {other_price})"
@@ -499,12 +525,30 @@ def _football_spread_blocked(betway_row, pinnacle_event, outcome_label, line):
         return None
     if favourite:
         return None
-    if gap > FOOTBALL_UNDERDOG_ODDS_GAP and line < FOOTBALL_UNDERDOG_MIN_LINE_IF_LOPSIDED:
+    gap_max, min_line = (
+        controls.fv("fb_underdog_gap"),
+        controls.fv("fb_underdog_min_line"),
+    )
+    if gap > gap_max and line < min_line:
         return (
             f"football spread {line:+g} on the underdog {seen} — odds gap {gap:.2f} is over "
-            f"{FOOTBALL_UNDERDOG_ODDS_GAP:g}, so it needs +{FOOTBALL_UNDERDOG_MIN_LINE_IF_LOPSIDED:g} or more"
+            f"{gap_max:g}, so it needs +{min_line:g} or more"
         )
     return None
+
+
+def _reprice_on_betway_line(pinnacle_event, line_type, outcome_label, pin_key, period):
+    """(fair_prob, nvp) of the bet side on Pinnacle's own price at Betway's line, or None."""
+    prices = altlines.line_prices(
+        pinnacle_event.get("eventId"), period, line_type, pin_key
+    )
+    if not prices or any(p is None or p <= 1.0 for p in prices):
+        return None
+    idx = {"home": 0, "away": 1, "over": 0, "under": 1}.get(outcome_label)
+    if idx is None:
+        return None
+    fp = power_method_devig(list(prices))[idx]
+    return fp, 1.0 / fp
 
 
 def _describe(pinnacle_event: dict) -> str:
@@ -537,7 +581,7 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
     """
     Every single alert gets a printed PASS/FAIL line with the reason,
     plus EV and NVP wherever they could be computed (N/A otherwise).
-    Only the category EV/NVP table (CATEGORY_THRESHOLDS) decides
+    Only the category EV/NVP filters (set on the dashboard) decide
     pass/fail.
     """
     stats.record_fetch()
@@ -548,9 +592,15 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
         _log(False, "unsupported sport", pinnacle_event, None, None)
         return None
 
-    if BLOCK_ALT_STAT_MARKETS and is_alt_stat_market(pinnacle_event):
+    if controls.fv("block_alt_stat") and is_alt_stat_market(pinnacle_event):
         stats.record_fail("corners/bookings market")
-        _log(False, "corners/bookings market — not a goals market, skipped", pinnacle_event, None, None)
+        _log(
+            False,
+            "corners/bookings market — not a goals market, skipped",
+            pinnacle_event,
+            None,
+            None,
+        )
         return None
 
     try:
@@ -562,7 +612,13 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
     )
     if period not in allowed:
         stats.record_fail("not a full-game period")
-        _log(False, f"period {period} market (not full game) — skipped", pinnacle_event, None, None)
+        _log(
+            False,
+            f"period {period} market (not full game) — skipped",
+            pinnacle_event,
+            None,
+            None,
+        )
         return None
 
     outcome_label = (pinnacle_event.get("outcome") or "").lower()
@@ -598,7 +654,13 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
     category = controls.category_of(sport, line_type, outcome_label)
     if not controls.is_enabled(category):
         stats.record_fail("category switched off")
-        _log(False, f"{category} is switched OFF in the dashboard", pinnacle_event, None, nvp)
+        _log(
+            False,
+            f"{category} is switched OFF in the dashboard",
+            pinnacle_event,
+            None,
+            nvp,
+        )
         return None
 
     if nvp > max_nvp:
@@ -613,6 +675,8 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
         return None
 
     ev_factor = 1.0  # 3-way handicaps lose where Pinnacle would refund (see push_prob)
+    priced_on_line = False
+    pin_key = None
     three_way, push_prob = False, 0.0
 
     if line_type == "money_line":
@@ -633,7 +697,9 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
         except (ValueError, TypeError):
             target_line = 0.0
         if line_type == "spread" and outcome_label == "away":
-            target_line = -target_line  # points = home handicap; the away team's own line is the opposite
+            target_line = (
+                -target_line
+            )  # points = home handicap; the away team's own line is the opposite
 
         team_name = (
             pinnacle_event["home"]
@@ -647,21 +713,29 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
         window = None
         line_gap = MAX_LINE_GAP  # default; the branches below widen it where needed
         if sport == "basketball" and line_type == "spread":
-            window = BASKETBALL_SPREAD_WINDOW
-            nearest = True  # closest line inside the window (ties go to the easier line)
+            window = (
+                controls.fv("bb_spread_down"),
+                controls.fv("bb_spread_up_pos"),
+                controls.fv("bb_spread_up_neg"),
+            )
+            nearest = (
+                True  # closest line inside the window (ties go to the easier line)
+            )
         elif sport == "basketball" and line_type == "total":
-            line_gap = BASKETBALL_TOTAL_MAX_LINE_GAP
+            line_gap = controls.fv("bb_total_gap")
         elif sport == "football" and line_type == "spread":
-            line_gap = FOOTBALL_SPREAD_MAX_LINE_GAP
+            line_gap = controls.fv("fb_spread_gap")
             nearest = True  # closest line within the gap
         elif sport == "football" and line_type == "total":
-            line_gap = FOOTBALL_TOTAL_MAX_LINE_GAP
+            line_gap = controls.fv("fb_total_gap")
             nearest = True
         else:
             line_gap = MAX_LINE_GAP
 
         other_team_name = (
-            pinnacle_event["away"] if outcome_label == "home" else pinnacle_event["home"]
+            pinnacle_event["away"]
+            if outcome_label == "home"
+            else pinnacle_event["home"]
         )
 
         # The engine returns (live, reason); accept a single value too.
@@ -705,7 +779,11 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
         is_exact = matched_line is not None and abs(matched_line - target_line) <= 0.01
         placement_fields = _live_placement_fields(live)
 
-        if sport == "football" and line_type == "spread" and FOOTBALL_SPREAD_RULES_ENABLED:
+        if (
+            sport == "football"
+            and line_type == "spread"
+            and controls.fv("fb_spread_rules")
+        ):
             blocked = _football_spread_blocked(
                 betway_row, pinnacle_event, outcome_label, matched_line
             )
@@ -714,23 +792,70 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
                 _log(False, blocked, pinnacle_event, None, nvp)
                 return None
 
+        # EV must be judged on the line actually bet
+        pin_key = (
+            (matched_line if outcome_label == "home" else -matched_line)
+            if line_type == "spread"
+            else matched_line
+        )
+        if is_exact:
+            priced_on_line = True
+        elif controls.fv("price_on_betway_line"):
+            repriced = _reprice_on_betway_line(
+                pinnacle_event, line_type, outcome_label, pin_key, period
+            )
+            if repriced is not None:
+                fair_prob, nvp = repriced
+                priced_on_line = True
+                if nvp > max_nvp:
+                    stats.record_fail("NVP too high on Betway line")
+                    _log(
+                        False,
+                        f"NVP {nvp:.3f} on Betway's line {matched_line:g} > max {max_nvp}",
+                        pinnacle_event,
+                        None,
+                        nvp,
+                    )
+                    return None
+            else:
+                if line_type == "spread":
+                    delta = matched_line - target_line
+                else:
+                    delta = (
+                        (target_line - matched_line)
+                        if outcome_label == "over"
+                        else (matched_line - target_line)
+                    )
+                if delta < -1e-9:
+                    stats.record_fail("Betway line harder, not priced by Pinnacle")
+                    _log(
+                        False,
+                        f"Betway line {matched_line:g} is harder than Pinnacle's {target_line:g} and Pinnacle has no price on it — skipped",
+                        pinnacle_event,
+                        None,
+                        nvp,
+                    )
+                    return None
+
     else:
         stats.record_fail("unsupported line type")
         _log(False, "unsupported line type", pinnacle_event, None, nvp)
         return None
 
     ev_percent = (betway_price * fair_prob * ev_factor - 1.0) * 100.0
+    fair_used = fair_prob
 
+    max_line_ev = controls.fv("max_line_ev")
     if (
-        MAX_LINE_EV_PERCENT is not None
+        max_line_ev > 0
         and sport in ("football", "basketball")
         and line_type in ("spread", "total")
-        and ev_percent > MAX_LINE_EV_PERCENT
+        and ev_percent > max_line_ev
     ):
         stats.record_fail("EV implausibly high (line mismatch?)")
         _log(
             False,
-            f"EV {ev_percent:.1f}% is above {MAX_LINE_EV_PERCENT:g}% — "
+            f"EV {ev_percent:.1f}% is above {max_line_ev:g}% — "
             f"probably a wrong line/selection, skipped",
             pinnacle_event,
             ev_percent,
@@ -766,10 +891,12 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
         and line_type == "money_line"
         and outcome_label in ("home", "away")
     ):
-        if REVERSE_ONLY_WHEN_FAVOURITE and not _reverse_is_favourite(
+        if controls.fv("reverse_only_fav") and not _reverse_is_favourite(
             betway_row, pinnacle_event, sport, period, outcome_label, betway_price
         ):
-            reverse_declined = True  # the other side is not the favourite: bet the original side
+            reverse_declined = (
+                True  # the other side is not the favourite: bet the original side
+            )
 
     if (
         sport in REVERSE_MONEYLINE_SPORTS
@@ -794,8 +921,8 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
             )
             return None
 
-        cap = REVERSE_MAX_ODDS.get(sport)
-        if cap is not None and rev_price >= cap:
+        cap = controls.fv("reverse_max_odds") if sport == "football" else 0
+        if cap and rev_price >= cap:
             stats.record_fail("reverse odds at/above cap")
             _log(
                 False,
@@ -807,6 +934,8 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
             return None
 
         rev_nvp, _rev_fair = compute_nvp_and_fair_prob(pinnacle_event, flipped_label)
+        if _rev_fair is not None:
+            fair_used = _rev_fair
 
         betway_price = rev_price
         placement_fields = rev_fields
@@ -819,6 +948,19 @@ def evaluate_pinnacle_event(pinnacle_event: dict, betway_rows: list):
 
     result = {
         "pinnacle_event_id": pinnacle_event.get("eventId"),
+        "period": period,
+        "alert_ts_ms": pinnacle_event.get("timestamp"),
+        "starts_ms": pinnacle_event.get("starts"),
+        "fair_prob": round(fair_used, 5),
+        "priced_on_line": bool(priced_on_line or line_type == "money_line"),
+        "pin_key": pin_key,
+        "is_alt": bool(pinnacle_event.get("altLine")),
+        "alert_key": "|".join(
+            str(pinnacle_event.get(k))
+            for k in ("eventId", "lineType", "points", "outcome", "periodNumber")
+        ),
+        "alert_from": pinnacle_event.get("changeFrom"),
+        "alert_to": pinnacle_event.get("changeTo"),
         "betway_event_id": betway_row.get("eventId"),
         "home": pinnacle_event.get("home"),
         "away": pinnacle_event.get("away"),

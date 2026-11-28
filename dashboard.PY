@@ -66,6 +66,16 @@ def _prev_price(e: dict):
 # ============================================================
 
 
+def last_move_pct(key):
+    """A market's last tick-to-tick move in percent, exactly as the sidebar shows it (None if unknown)."""
+    with _lock:
+        m = _markets.get(key)
+        if not m or len(m["pts"]) < 2:
+            return None
+        a, b = m["pts"][-2][1], m["pts"][-1][1]
+    return (b / a - 1) * 100 if a else None
+
+
 def record_tick(e: dict):
     """Store one Pinnacle alert as a price tick. Never raises."""
     global _fields_printed
@@ -311,6 +321,16 @@ table.st{border-collapse:collapse;width:100%;font-size:12px}
 .sw.on{background:#17403a;border-color:var(--up);color:#fff}.sw.offb{background:#2a2f3d}
 .cellbar::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:var(--w);background:var(--bc);opacity:.22;border-radius:2px}
 .cellbar span{position:relative}
+a.rl{color:var(--txt);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:4px 11px;font-size:12px;background:var(--bg)}a.rl:hover{background:#171c2a;border-color:var(--acc)}
+button.rl{color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:4px 11px;font-size:12px;background:var(--bg);cursor:pointer}button.rl:hover{background:#171c2a;border-color:var(--acc)}button.rl.chg{border-color:var(--amb);color:var(--amb)}
+#fltpanel{position:fixed;top:56px;right:14px;width:min(820px,96vw);max-height:84vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 34px #000b;z-index:60;padding:10px 16px 16px}
+#fltpanel[hidden]{display:none}
+.fph{display:flex;align-items:center;gap:12px;position:sticky;top:-10px;background:var(--panel);padding:6px 0 8px;z-index:2}.fph button{background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:3px 10px;cursor:pointer}
+#fltpanel h3{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px;margin:14px 0 6px;font-weight:600}
+#fltpanel table.ft{border-collapse:collapse}.ft th,.ft td{padding:3px 14px 3px 0;text-align:left;font-weight:400}.ft th{color:var(--mut);font-size:11px}
+#fltpanel input[type=number]{width:88px;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:3px 6px;font:inherit;text-align:right}#fltpanel input:disabled{opacity:.5}
+.fr{display:flex;align-items:center;gap:10px;padding:3px 0}.fr label{flex:1}.mod input[type=number]{border-color:var(--amb)!important}.fr.mod label{color:var(--amb)}
+button.rst{border:0;background:transparent;color:var(--amb);cursor:pointer;font-size:14px;padding:0 4px}.rst0{display:inline-block;width:24px}
 select.sel{background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:3px 7px;font:inherit}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#4a2227;border:1px solid var(--down);padding:7px 16px;border-radius:6px;z-index:9;display:none}
 @media(max-width:1650px){.sbody{grid-template-columns:1fr}.bars{border-right:0;border-bottom:1px solid var(--line);min-height:0;height:250px}}
@@ -326,6 +346,8 @@ select.sel{background:var(--bg);color:var(--txt);border:1px solid var(--line);bo
   <div class="row1">
     <h1>Bot dashboard</h1>
     <span id="bstat" class="bstat off">○ CONTROLS OFFLINE</span>
+    <a id="rptlink" class="rl" href="/report" target="_blank" title="Searchable list of every bet with drop %, CLV and time to kickoff">Bets report ↗</a>
+    <button id="fltbtn" class="rl" title="Change the EV, NVP and other bet filters">Filters ⚙</button>
     <span><span id="dot" class="dot"></span><span id="status"></span></span>
     <div class="rng" id="rng">
       <button data-r="1h">1H</button><button data-r="6h">6H</button><button data-r="24h">24H</button>
@@ -339,6 +361,7 @@ select.sel{background:var(--bg);color:var(--txt);border:1px solid var(--line);bo
   <div class="row2" id="ctl"></div>
   <div class="row2" id="stk"></div>
 </header>
+<div id="fltpanel" hidden><div class="fph"><b>Bot filters</b><span class="s">saved instantly · applies from the next alert · amber = changed from the default</span><span style="flex:1"></span><button id="fltreset">Reset all</button><button id="fltclose">✕</button></div><div id="fltbody"></div></div>
 <div class="content">
   <div class="main">
     <section class="panel">
@@ -523,6 +546,7 @@ const ALLC='#4fc3f7';
 let controls=Object.assign({},DATA.controls.markets);
 let stakes=Object.assign({},DATA.controls.stakes),ssig=JSON.stringify(stakes);
 const SLIM=DATA.controls.stakeLimits;
+let filt=Object.assign({},DATA.controls.filters||{}),fsig=JSON.stringify(filt);const FSPEC=DATA.controls.filterSpecs||[];
 let botRunning=null, stopping=false, apiOk=false, sig='';
 const API=(location.protocol==='file:')?('http://127.0.0.1:'+DATA.api.port):'';
 const TOKEN=window.__TOKEN__||DATA.api.token;
@@ -563,6 +587,35 @@ async function setStake(inp){
     const l=inp.closest('.schip');l.classList.add('ok');setTimeout(()=>l.classList.remove('ok'),1200);
   }catch(e){inp.value=stakes[k];toast('Could not save the stake — reload the page');}
 }
+function fdisp(s,v){return s.kind==='bool'?(v?'on':'off'):v}
+function renderFilters(){
+  const el=$('fltbody');if(!el||!FSPEC.length)return;
+  const mod=s=>filt[s.key]!==s.default;
+  const inp=s=>s.kind==='bool'
+    ?`<input type="checkbox" data-k="${esc(s.key)}"${filt[s.key]?' checked':''}${apiOk?'':' disabled'}>`
+    :`<input type="number" data-k="${esc(s.key)}" min="${s.min}" max="${s.max}" step="${s.step}" value="${filt[s.key]}"${apiOk?'':' disabled'}>`;
+  const rst=s=>mod(s)?`<button class="rst" data-r="${esc(s.key)}" title="Back to the default (${fdisp(s,s.default)})">↺</button>`:'<span class="rst0"></span>';
+  const rows=[...new Set(FSPEC.filter(s=>s.row).map(s=>s.row))];
+  let h='<h3>Minimum EV % and maximum NVP, per bet type</h3><table class="ft"><tr><th></th><th>Min EV %</th><th>Max NVP</th></tr>'+rows.map(r=>{
+    const ev=FSPEC.find(s=>s.row===r&&s.col==='ev'),nv=FSPEC.find(s=>s.row===r&&s.col==='nvp');
+    return `<tr><td>${esc(r)}</td><td class="${mod(ev)?'mod':''}">${inp(ev)}${rst(ev)}</td><td class="${mod(nv)?'mod':''}">${inp(nv)}${rst(nv)}</td></tr>`}).join('')+'</table>';
+  const groups=[...new Set(FSPEC.filter(s=>!s.row).map(s=>s.group))];
+  h+=groups.map(g=>`<h3>${esc(g)}</h3>`+FSPEC.filter(s=>!s.row&&s.group===g).map(s=>`<div class="fr${mod(s)?' mod':''}"><label title="${esc(s.help||'')}">${esc(s.label)}</label>${inp(s)}${rst(s)}</div>`).join('')).join('');
+  el.innerHTML=h;
+  el.querySelectorAll('input').forEach(i=>i.onchange=()=>setFilter(i));
+  el.querySelectorAll('button.rst').forEach(b=>b.onclick=()=>postFilter({reset:b.dataset.r}));
+  const n=FSPEC.filter(mod).length;$('fltbtn').textContent='Filters ⚙'+(n?' · '+n+' changed':'');$('fltbtn').classList.toggle('chg',n>0);
+}
+async function postFilter(body){
+  if(!apiOk){toast('Controls are offline — start the bot with: python main.py');renderFilters();return;}
+  try{
+    const r=await fetch(API+'/api/filter',{method:'POST',headers:{'X-Token':TOKEN,'Content-Type':'text/plain'},body:JSON.stringify(body)});
+    const j=await r.json();
+    if(!r.ok){toast(j.error||('HTTP '+r.status));renderFilters();return;}
+    filt=Object.assign({},j.filters);fsig=JSON.stringify(filt);renderFilters();toast('Saved — applies from the next alert');
+  }catch(e){toast('Could not save — reload the page');renderFilters();}
+}
+function setFilter(inp){postFilter({key:inp.dataset.k,value:inp.type==='checkbox'?inp.checked:inp.value})}
 async function toggleMarket(k,on){
   if(!apiOk){toast('Controls are offline — start the bot with: python main.py');return;}
   const prev=controls[k];controls[k]=on;sig=JSON.stringify(controls);renderControls();renderAll();
@@ -585,6 +638,9 @@ function applyState(st){
   const ns=JSON.stringify(st.stakes);
   const typing=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#stk');
   if((ns!==ssig||!was)&&!typing){ssig=ns;stakes=Object.assign({},st.stakes);renderStakes();}
+  const nf=JSON.stringify(st.filters);
+  const ftyping=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#fltpanel');
+  if(st.filters&&(nf!==fsig||!was)&&!ftyping){fsig=nf;filt=Object.assign({},st.filters);renderFilters();}
   updateBotUi();
 }
 async function pollState(){
@@ -889,7 +945,11 @@ $('filter').value=load('filter','');
 $('filter').oninput=()=>{store('filter',$('filter').value);renderList(true);};
 $('sort').onchange=()=>{store('sort',$('sort').value);renderList(true);};
 
-buildRoiSel();renderControls();renderStakes();updateBotUi();
+buildRoiSel();renderControls();renderStakes();renderFilters();updateBotUi();
+$('fltbtn').onclick=()=>{const p=$('fltpanel');p.hidden=!p.hidden;if(!p.hidden)renderFilters();};
+$('fltclose').onclick=()=>{$('fltpanel').hidden=true;};
+$('fltreset').onclick=()=>{if(confirm('Reset ALL filters to their defaults?'))postFilter({reset:'all'});};
+(function(){const a=$('rptlink');if(a&&location.protocol==='file:')a.href='http://127.0.0.1:'+((DATA.api&&DATA.api.port)||8765)+'/report';})();
 renderAll();markDrop();renderList();renderOdds();updateStatus();
 pollState();pollData();
 setInterval(pollState,2000);setInterval(pollData,3000);setInterval(updateStatus,5000);
@@ -924,6 +984,8 @@ def write_dashboard():
                 "markets": ctl["markets"],
                 "stakes": ctl["stakes"],
                 "stakeLimits": {"min": controls.MIN_STAKE, "max": controls.MAX_STAKE},
+                "filters": controls.filter_values(ctl),
+                "filterSpecs": controls.FILTER_SPECS,
             },
             "api": {"port": PORT, "token": ctl["token"]},
         }
